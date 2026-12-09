@@ -1,0 +1,2 @@
+%LOCALAPPDATA%\k8s-tools\minikube.exe
+C:\Program Files\Docker\Docker\resources\bin\kubectl.exe
